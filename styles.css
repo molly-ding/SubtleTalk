@@ -94,11 +94,21 @@ p {
   line-height: 1.35;
 }
 
-.status {
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: clamp(42px, 7vw, 72px);
+}
+
+.status,
+.repo-link {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  margin-top: clamp(42px, 7vw, 72px);
+  min-height: 44px;
   padding: 11px 22px;
   border: 1px solid rgba(255, 255, 255, 0.15);
   border-radius: 999px;
@@ -112,6 +122,41 @@ p {
   letter-spacing: 0.16em;
   text-transform: uppercase;
   backdrop-filter: blur(10px);
+}
+
+.repo-link {
+  gap: 10px;
+  padding-inline: 24px;
+  border-color: rgba(255, 255, 255, 0.24);
+  color: var(--text);
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.105);
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease,
+    background 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.repo-link svg {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 auto;
+  fill: currentColor;
+}
+
+.repo-link:hover {
+  border-color: rgba(121, 220, 233, 0.48);
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow:
+    0 18px 50px rgba(0, 0, 0, 0.35),
+    0 0 28px rgba(121, 220, 233, 0.08);
+  transform: translateY(-2px);
+}
+
+.repo-link:focus-visible {
+  outline: 3px solid rgba(121, 220, 233, 0.56);
+  outline-offset: 4px;
 }
 
 @media (max-width: 640px) {
@@ -130,7 +175,13 @@ p {
     line-height: 1.45;
   }
 
-  .status {
+  .actions {
     margin-top: 42px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .repo-link {
+    transition: none;
   }
 }
