@@ -1,11 +1,17 @@
-# SubtleTalk
+# 🔥 SubtleTalk: Generating Controllable Weakly-correlated Facial Dynamics for 3D Talking Heads via Residual Flow Matching
 
-**SubtleTalk: Generating Controllable Weakly-correlated Facial Dynamics for 3D
-Talking Heads via Residual Flow Matching**
+This is the official repository for the following paper:
 
-**Accepted to ACM Multimedia 2026.**
+> **SubtleTalk: Generating Controllable Weakly-correlated Facial Dynamics for
+> 3D Talking Heads via Residual Flow Matching**
+>
+> **Accepted to ACM Multimedia 2026.**
 
-[Project Page](https://molly-ding.github.io/SubtleTalk/)
+**Paper Link:** [[arXiv PDF]](https://arxiv.org/pdf/2608.06408)
+
+**Project Page:** [SubtleTalk](https://molly-ding.github.io/SubtleTalk/)
+
+**Code and Dataset:** Coming soon.
 
 ## Comparison with Baselines
 
